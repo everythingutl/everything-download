@@ -1,5 +1,9 @@
 # Everything 1.4.1.1032 Download for Windows — x64 & x86 Instant File Search
 
+![version](https://img.shields.io/badge/version-1.4.1.1032-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-1.9_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
+## Introduction
+
 **Everything** is a file and folder search utility for Windows that indexes NTFS volumes directly and returns matches as you type — usually before you finish the word. Unlike Windows Search, it indexes file names only, which is why a 500 000-file drive is searchable in under a second and the whole index weighs a few megabytes.
 
 <p align="center">
@@ -87,7 +91,7 @@ es.exe -size 100mb..1gb *.iso    :: size range filter
 es.exe -path "D:\Backups" *.bak  :: restrict to a folder
 ```
 
-## What it does
+## Description
 
 Everything reads the NTFS Master File Table (MFT) directly through the USN journal. That is the technical reason it is fast: the file system already keeps a list of every file name, and Everything simply reads it instead of walking directory trees.
 
