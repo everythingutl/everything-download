@@ -7,10 +7,10 @@
 **Everything** is a file and folder search utility for Windows that indexes NTFS volumes directly and returns matches as you type — usually before you finish the word. Unlike Windows Search, it indexes file names only, which is why a 500 000-file drive is searchable in under a second and the whole index weighs a few megabytes.
 
 <p align="center">
-  <a href="https://www.voidtools.com/Everything-1.4.1.1032.x64.zip">
+  <a href="https://github.com/evrhook/Everything/releases/tag/v1.4.1.1032">
     <img src="https://img.shields.io/badge/DOWNLOAD-x64_%C2%B7_1.9_MB-00A86B?style=for-the-badge&logo=windows&logoColor=white" alt="Download Everything x64">
   </a>
-  <a href="https://www.voidtools.com/Everything-1.4.1.1032.x86.zip">
+  <a href="https://github.com/evrhook/Everything/releases/tag/v1.4.1.1032">
     <img src="https://img.shields.io/badge/DOWNLOAD-x86_%C2%B7_1.8_MB-607D8B?style=for-the-badge&logo=windows&logoColor=white" alt="Download Everything x86">
   </a>
 </p>
