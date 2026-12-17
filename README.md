@@ -24,15 +24,6 @@
 | **Platform** | Windows 7 / 8 / 10 / 11, Windows Server 2008 R2+ |
 | **License** | Freeware (free for personal and commercial use) |
 
-## Download
-
-| Architecture | File | Size | Link |
-|---|---|---|---|
-| **64-bit (x64)** — recommended | `Everything-1.4.1.1032.x64.zip` | 1.9 MB | [Download](https://www.voidtools.com/Everything-1.4.1.1032.x64.zip) |
-| **32-bit (x86)** — older PCs | `Everything-1.4.1.1032.x86.zip` | 1.8 MB | [Download](https://www.voidtools.com/Everything-1.4.1.1032.x86.zip) |
-
-Both archives are portable: unpack and run `Everything.exe`. No installer, no background service, no registry keys unless you enable them.
-
 ## Works with
 
 | | |
